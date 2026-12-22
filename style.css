@@ -1,0 +1,48 @@
+/* Setări generale și prevenire overflow orizontal */
+html, body {
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    color: #333333;
+}
+
+/* Culoare personalizată inspirată din logo */
+.text-teal {
+    color: #3aa39f;
+}
+
+/* Dimensiuni corecte pentru imaginile din carusel */
+.imagine-carusel {
+    height: 550px;
+    object-fit: cover; /* Taie imaginea frumos fără să o turtească */
+}
+
+/* Ajustare înălțime carusel pe ecrane mici (telefoane) */
+@media (max-width: 768px) {
+    .imagine-carusel {
+        height: 320px;
+    }
+}
+
+/* Dimensiuni uniforme pentru imaginile din carduri */
+.imagine-card {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Dimensiuni pentru pozele instructorilor */
+.poza-instructor {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+/* Efect hover discret pe carduri */
+.card {
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
